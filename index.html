@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Mẫu Thiệp Cưới Đẹp — In Nhanh Phước Bình</title>
-  <meta name="description" content="Xem 34 mẫu thiệp cưới thực tế (phôi tiêu chuẩn 4K & thiệp thơm cao cấp 5K), tính giá ưu đãi tự động theo số lượng và gửi thông tin đặt thiệp nhanh qua Zalo 0364 020 184." />
+  <title>Mẫu Thiệp Cưới Đẹp (34 Mẫu) — In Nhanh Phước Bình</title>
+  <meta name="description" content="Xem 34 mẫu thiệp cưới thực tế (phôi tiêu chuẩn & thiệp thơm cao cấp), chọn mẫu ưng ý và gửi thông tin nhận báo giá ưu đãi theo số lượng qua Zalo 0364 020 184." />
   <meta property="og:title" content="Mẫu Thiệp Cưới Đẹp (34 Mẫu) — In Nhanh Phước Bình" />
-  <meta property="og:description" content="Chọn mẫu thiệp cưới trực tiếp, tự tính báo giá ưu đãi theo số lượng & đổi ngày Âm lịch. Zalo chốt đơn: 0364 020 184." />
+  <meta property="og:description" content="Xem trực tiếp 34 mẫu thiệp cưới thực tế, chọn mẫu & gửi thông tin nhận báo giá ưu đãi theo số lượng. Zalo: 0364 020 184." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="./IN2514.jpg" />
   <meta name="theme-color" content="#7c1920" />
@@ -267,30 +267,32 @@
 
     .hero-title {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 26px;
+      font-size: 27px;
       font-weight: 700;
       color: var(--text);
       line-height: 1.2;
     }
 
-    .hero-price-row {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-      flex-wrap: wrap;
+    .contact-quote-box {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 2px;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      border-radius: 12px;
+      padding: 10px 14px;
     }
 
-    .hero-price {
-      font-size: 26px;
+    .contact-quote-title {
+      font-size: 15px;
       font-weight: 800;
       color: var(--primary);
-      letter-spacing: -0.02em;
     }
 
-    .hero-price-unit {
-      font-size: 13px;
+    .contact-quote-sub {
+      font-size: 12px;
       color: var(--muted);
-      font-weight: 600;
+      font-weight: 500;
     }
 
     .perk-list {
@@ -410,13 +412,13 @@
 
     .search-box {
       position: relative;
-      min-width: 210px;
-      flex: 0 1 260px;
+      min-width: 220px;
+      flex: 0 1 270px;
     }
 
     .search-box input {
       width: 100%;
-      padding: 8px 12px 8px 34px;
+      padding: 8px 12px 8px 38px;
       border: 1.5px solid var(--border);
       border-radius: 999px;
       font-family: inherit;
@@ -430,7 +432,7 @@
 
     .search-icon {
       position: absolute;
-      left: 11px;
+      left: 13px;
       top: 50%;
       transform: translateY(-50%);
       font-size: 13px;
@@ -545,11 +547,13 @@
       color: var(--text);
     }
 
-    .tpl-price {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--primary);
+    .tpl-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
     }
+
+    .tpl-tag.scented { color: var(--gold); font-weight: 700; }
 
     .empty-state {
       grid-column: 1 / -1;
@@ -562,38 +566,31 @@
       border-radius: 12px;
     }
 
-    /* ===== DISCOUNT TIER BAR ===== */
-    .tier-grid {
+    /* ===== HIGHLIGHTS STRIP ===== */
+    .highlight-strip {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 8px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 9px;
       margin-bottom: 14px;
     }
 
-    .tier-box {
-      border: 1.5px solid var(--border);
+    .hl-box {
+      border: 1px solid var(--border);
       background: #faf8f5;
-      border-radius: 10px;
-      padding: 9px 10px;
+      border-radius: 11px;
+      padding: 10px 12px;
       text-align: center;
-      transition: all 0.15s ease;
     }
 
-    .tier-box.active {
-      border-color: var(--primary);
-      background: var(--primary-soft);
-    }
-
-    .tier-qty {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .tier-off {
-      font-size: 12px;
+    .hl-title {
+      font-size: 12.5px;
       font-weight: 800;
-      color: var(--primary);
+      color: var(--primary-dark);
+    }
+
+    .hl-sub {
+      font-size: 11.5px;
+      color: var(--muted);
       margin-top: 2px;
     }
 
@@ -689,7 +686,7 @@
       margin-top: 6px;
       padding-top: 10px;
       border-top: 1px dashed #e2b8bc;
-      font-size: 16px;
+      font-size: 14.5px;
       font-weight: 800;
       color: var(--primary);
     }
@@ -705,10 +702,15 @@
       font-weight: 600;
     }
 
-    .sum-ok {
-      color: var(--ok);
-      font-weight: 600;
+    /* ===== STORE FOOTER NOTE ===== */
+    .store-footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      padding: 6px 10px 14px;
     }
+
+    .store-footer strong { color: var(--primary-dark); }
 
     /* ===== FLOATING JUMP & BOTTOM BAR ===== */
     .float-jump {
@@ -763,11 +765,11 @@
       font-weight: 600;
     }
 
-    .bar-total {
-      font-size: 20px;
+    .bar-cta-text {
+      font-size: 15.5px;
       font-weight: 800;
       color: var(--primary);
-      line-height: 1.15;
+      line-height: 1.2;
     }
 
     /* ===== LIGHTBOX MODAL ===== */
@@ -916,10 +918,9 @@
       .card { padding: 14px; border-radius: 14px; }
       .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
       .form-grid { grid-template-columns: 1fr; }
-      .tier-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .highlight-strip { grid-template-columns: 1fr; gap: 7px; }
       .hero-title { font-size: 22px; }
-      .hero-price { font-size: 23px; }
-      .bar-total { font-size: 18px; }
+      .bar-cta-text { font-size: 14px; }
     }
   </style>
 </head>
@@ -928,7 +929,7 @@
     <div class="topbar-inner">
       <div>
         <div class="brand-title">Thiệp Cưới — In Nhanh Phước Bình</div>
-        <div class="brand-sub">34 mẫu thiệp thực tế • Báo giá tự động • Giao nhanh</div>
+        <div class="brand-sub">34 mẫu thiệp thực tế • Thiết kế duyệt mẫu • Giao nhanh</div>
       </div>
       <div class="header-actions">
         <a class="zalo-chip" href="https://zalo.me/0364020184" target="_blank" rel="noopener">
@@ -953,24 +954,24 @@
 
         <div class="hero-info">
           <div>
-            <div class="hero-kicker" id="wedHeroKicker">Phôi tiêu chuẩn</div>
+            <div class="hero-kicker" id="wedHeroKicker">Phôi tiêu chuẩn • Bộ 01–24</div>
             <h1 class="hero-title" id="wedHeroTitle">Bộ 01 • IN2514</h1>
           </div>
 
-          <div class="hero-price-row">
-            <span class="hero-price" id="wedHeroPrice">4.000đ</span>
-            <span class="hero-price-unit">/ bộ (tối thiểu 200 bộ)</span>
+          <div class="contact-quote-box">
+            <div class="contact-quote-title">📩 Liên hệ Zalo nhận báo giá ưu đãi</div>
+            <div class="contact-quote-sub">Giảm giá theo số lượng • Đặt càng nhiều càng lợi</div>
           </div>
 
           <ul class="perk-list">
-            <li><span class="perk-dot">✓</span><span>Đặt từ <strong>400 bộ trở lên</strong> tự động giảm thêm đến <strong>7.5%</strong>.</span></li>
-            <li><span class="perk-dot">✓</span><span>Thiệp nhóm họ in kèm chỉ <strong>800đ / thiệp</strong>.</span></li>
-            <li><span class="perk-dot">✓</span><span>Gửi mẫu thiết kế cho cô dâu chú rể <strong>duyệt kỹ trước khi in</strong>.</span></li>
+            <li><span class="perk-dot">✓</span><span>Nhận in từ <strong>200 bộ trở lên</strong>, chiết khấu tốt theo số lượng.</span></li>
+            <li><span class="perk-dot">✓</span><span>Có hỗ trợ in kèm <strong>thiệp nhóm họ</strong> đồng bộ theo mẫu.</span></li>
+            <li><span class="perk-dot">✓</span><span>Lên file thiết kế &amp; gửi cô dâu chú rể <strong>duyệt kỹ trước khi in</strong>.</span></li>
           </ul>
 
           <div class="hero-btn-row">
             <button type="button" class="btn btn-primary" onclick="scrollToOrderForm()">
-              ✍️ Chọn mẫu này &amp; điền thông tin
+              ✍️ Chọn mẫu này &amp; nhận báo giá
             </button>
             <button type="button" class="btn btn-outline btn-sm" id="heroFavBtn" onclick="toggleFav(selectedWed.code)">
               ♡ Yêu thích
@@ -987,17 +988,17 @@
     <section class="card" id="gallerySection">
       <div class="section-head">
         <div>
-          <h2 class="section-title">Chọn Mẫu Thiệp Cưới (34 Mẫu)</h2>
+          <h2 class="section-title">Bộ Sưu Tập 34 Mẫu Thiệp Cưới</h2>
           <div class="section-sub">Chạm vào từng mẫu để xem ảnh lớn, bấm ♥ để lưu các mẫu ưng ý so sánh</div>
         </div>
-        <span class="pill-badge">✨ Bộ 25–34: Thiệp thơm cao cấp 5K</span>
+        <span class="pill-badge">✨ Bộ 25–34: Thiệp thơm cao cấp</span>
       </div>
 
       <div class="toolbar">
         <div class="filter-pills" id="filterPills">
           <button type="button" class="filter-pill active" data-filter="all" onclick="setFilter('all')">Tất cả (34)</button>
-          <button type="button" class="filter-pill" data-filter="standard" onclick="setFilter('standard')">Tiêu chuẩn 4K (24)</button>
-          <button type="button" class="filter-pill" data-filter="scented" onclick="setFilter('scented')">✨ Thiệp thơm 5K (10)</button>
+          <button type="button" class="filter-pill" data-filter="standard" onclick="setFilter('standard')">Phôi tiêu chuẩn (24)</button>
+          <button type="button" class="filter-pill" data-filter="scented" onclick="setFilter('scented')">✨ Thiệp thơm cao cấp (10)</button>
           <button type="button" class="filter-pill" data-filter="fav" onclick="setFilter('fav')" id="favFilterBtn">♥ Đã thích (0)</button>
         </div>
 
@@ -1010,39 +1011,34 @@
       <div class="gallery-grid" id="wedTemplates"></div>
     </section>
 
-    <!-- 3. TÍNH BÁO GIÁ & ĐIỀN THÔNG TIN THIỆP -->
+    <!-- 3. ĐIỀN THÔNG TIN ĐẶT THIỆP & NHẬN BÁO GIÁ -->
     <section class="card" id="orderFormSection">
       <div class="section-head">
         <div>
-          <h2 class="section-title">Báo Giá &amp; Thông Tin In Thiệp</h2>
-          <div class="section-sub">Điền sẵn thông tin để tiệm lên file thiết kế nhanh, gửi duyệt qua Zalo</div>
+          <h2 class="section-title">Gửi Thông Tin &amp; Nhận Báo Giá</h2>
+          <div class="section-sub">Chọn số lượng dự kiến và điền thông tin (nếu đã có) để tiệm báo giá nhanh qua Zalo</div>
         </div>
         <button type="button" class="btn btn-outline btn-sm" onclick="clearDraft()" title="Xóa thông tin đã nhập">🗑 Xóa nháp</button>
       </div>
 
-      <!-- Mốc ưu đãi -->
-      <div class="tier-grid" id="tierGrid">
-        <div class="tier-box" data-tier="0">
-          <div class="tier-qty">200 – 399 bộ</div>
-          <div class="tier-off">Giá chuẩn</div>
+      <div class="highlight-strip">
+        <div class="hl-box">
+          <div class="hl-title">📦 Nhận in từ 200 bộ</div>
+          <div class="hl-sub">Đa dạng mẫu truyền thống &amp; hiện đại</div>
         </div>
-        <div class="tier-box" data-tier="1">
-          <div class="tier-qty">400 – 599 bộ</div>
-          <div class="tier-off">Giảm 2.5%</div>
+        <div class="hl-box">
+          <div class="hl-title">🎁 Giảm theo số lượng</div>
+          <div class="hl-sub">Đặt càng nhiều giá càng ưu đãi</div>
         </div>
-        <div class="tier-box" data-tier="2">
-          <div class="tier-qty">600 – 799 bộ</div>
-          <div class="tier-off">Giảm 5.0%</div>
-        </div>
-        <div class="tier-box" data-tier="3">
-          <div class="tier-qty">Từ 800 bộ</div>
-          <div class="tier-off">Giảm 7.5%</div>
+        <div class="hl-box">
+          <div class="hl-title">🎨 Duyệt mẫu trước khi in</div>
+          <div class="hl-sub">Chỉnh sửa nhanh đến khi ưng ý</div>
         </div>
       </div>
 
       <div class="form-grid">
         <div>
-          <label for="wedQty">Số lượng thiệp chính <span class="label-hint">(Tối thiểu 200 bộ)</span></label>
+          <label for="wedQty">Số lượng thiệp chính dự kiến <span class="label-hint">(Tối thiểu 200 bộ)</span></label>
           <input type="number" id="wedQty" min="0" step="50" value="200" placeholder="VD: 300" oninput="onFormChange()" />
           <div class="quick-chips" id="qtyChips">
             <button type="button" class="chip-btn" onclick="setWedQty(200)">200</button>
@@ -1056,7 +1052,7 @@
         </div>
 
         <div>
-          <label for="wedGroupQty">Thiệp nhóm họ <span class="label-hint">(800đ / thiệp)</span></label>
+          <label for="wedGroupQty">Thiệp nhóm họ <span class="label-hint">(tùy chọn in kèm)</span></label>
           <input type="number" id="wedGroupQty" min="0" step="10" value="0" placeholder="VD: 30" oninput="onFormChange()" />
           <div class="quick-chips" id="groupChips">
             <button type="button" class="chip-btn" onclick="setGroupQty(0)">Không</button>
@@ -1114,7 +1110,7 @@
 
         <div class="field-full">
           <label for="wedExtraNote">Ghi chú thêm <span class="label-hint">(sơ đồ đường đi, QR mừng cưới, yêu cầu riêng...)</span></label>
-          <textarea id="wedExtraNote" rows="2" placeholder="VD: Thêm mã QR bản đồ nhà hàng, in 2 mặt sơ đồ, cần gấp ngày..." oninput="saveDraft()"></textarea>
+          <textarea id="wedExtraNote" rows="2" placeholder="VD: Thêm mã QR bản đồ nhà hàng, in 2 mặt sơ đồ, cần lấy ngày..." oninput="saveDraft()"></textarea>
         </div>
 
         <div>
@@ -1123,26 +1119,30 @@
         </div>
 
         <div>
-          <label for="cusPhone">Số điện thoại / Zalo nhận file duyệt</label>
+          <label for="cusPhone">Số điện thoại / Zalo nhận báo giá &amp; file duyệt</label>
           <input type="tel" id="cusPhone" placeholder="Nhập SĐT Zalo liên hệ" oninput="saveDraft()" />
         </div>
       </div>
 
-      <!-- Bảng tóm tắt giá -->
+      <!-- Bảng tóm tắt lựa chọn -->
       <div class="summary-card" id="wedSummary"></div>
     </section>
+
+    <div class="store-footer">
+      📍 <strong>In Nhanh Phước Bình</strong> — Chợ mới Phước Bình, hướng đi Long Điền • Zalo: <strong>0364 020 184</strong>
+    </div>
   </main>
 
-  <button type="button" class="float-jump" id="floatJumpBtn" onclick="scrollToOrderForm()">↓ Điền thông tin đặt thiệp</button>
+  <button type="button" class="float-jump" id="floatJumpBtn" onclick="scrollToOrderForm()">↓ Gửi mẫu &amp; nhận báo giá</button>
 
   <div class="bottom-bar">
     <div class="bottom-bar-inner">
       <div>
-        <div class="bar-meta" id="barMeta">Bộ 01 • IN2514 • #TC-0000</div>
-        <div class="bar-total" id="grandTotal">800.000đ</div>
+        <div class="bar-meta" id="barMeta">Đang chọn: Bộ 01 • IN2514</div>
+        <div class="bar-cta-text" id="barSubText">Liên hệ Zalo nhận báo giá ưu đãi</div>
       </div>
       <button type="button" class="btn btn-primary" onclick="openOrderModal()">
-        💬 Gửi đơn qua Zalo
+        💬 Gửi mẫu qua Zalo
       </button>
     </div>
   </div>
@@ -1151,7 +1151,7 @@
   <div class="modal-backdrop hidden" id="lightboxModal" onclick="closeLightbox(event)">
     <div class="lightbox-shell" onclick="event.stopPropagation()">
       <div class="lightbox-head">
-        <div class="lightbox-title" id="lbTitle">Bộ 01 • IN2514 — 4.000đ / bộ</div>
+        <div class="lightbox-title" id="lbTitle">Bộ 01 • IN2514 — Phôi tiêu chuẩn</div>
         <button type="button" class="lightbox-close" aria-label="Đóng" onclick="closeLightbox()">✕</button>
       </div>
       <div class="lightbox-body" id="lbSwipeArea">
@@ -1173,11 +1173,11 @@
   <div class="modal-backdrop hidden" id="orderModal" onclick="closeOrderModal(event)">
     <div class="order-dialog" onclick="event.stopPropagation()">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
-        <h3 class="section-title" style="font-size:19px;">Xác Nhận Đơn Đặt Thiệp</h3>
+        <h3 class="section-title" style="font-size:19px;">Gửi Mẫu &amp; Nhận Báo Giá Qua Zalo</h3>
         <button type="button" class="btn btn-outline btn-sm" onclick="closeOrderModal()">Đóng</button>
       </div>
       <p style="font-size:12.5px;color:var(--muted);margin-top:4px;">
-        Khi bấm nút gửi Zalo, hệ thống sẽ <strong>tự động sao chép sẵn toàn bộ nội dung bên dưới</strong>. Nếu Zalo trên điện thoại chưa tự dán, bạn chỉ cần chạm giữ ô nhắn tin → <strong>Dán (Paste)</strong> rồi gửi cho tiệm nhé!
+        Khi bấm gửi Zalo, hệ thống sẽ <strong>tự động sao chép sẵn nội dung bên dưới</strong>. Nếu Zalo trên điện thoại chưa tự dán, bạn chỉ cần chạm giữ ô nhắn tin → <strong>Dán (Paste)</strong> rồi gửi để tiệm báo giá ưu đãi cho bạn nhé!
       </p>
       <div class="order-preview-box" id="orderPreviewText"></div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;">
@@ -1204,7 +1204,6 @@
     const wedTemplates = RAW_CODES.map((code, i) => ({
       no: i + 1,
       code,
-      price: (i + 1) >= 25 ? 5000 : 4000,
       isScented: (i + 1) >= 25,
       imgSrc: `./${code}.jpg`
     }));
@@ -1244,10 +1243,6 @@
       toastTimer = setTimeout(() => el.classList.remove("show"), 2300);
     }
 
-    function formatVND(num) {
-      return Math.round(num).toLocaleString("vi-VN") + "đ";
-    }
-
     function pad2(n) {
       return String(n).padStart(2, "0");
     }
@@ -1260,7 +1255,7 @@
         if (currentFilter === "scented" && !t.isScented) return false;
         if (currentFilter === "fav" && !favorites.has(t.code)) return false;
         if (q) {
-          const hay = `bo ${t.no} bộ ${pad2(t.no)} ${t.code} ${t.isScented ? "thom thơm 5k" : "tieu chuan tiêu chuẩn 4k"}`.toLowerCase();
+          const hay = `bo ${t.no} bộ ${pad2(t.no)} ${t.code} ${t.isScented ? "thom thơm cao cap cao cấp" : "tieu chuan tiêu chuẩn"}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -1303,6 +1298,7 @@
 
     function renderHero() {
       const labelNo = `Bộ ${pad2(selectedWed.no)}`;
+      const lineLabel = selectedWed.isScented ? "Thiệp thơm cao cấp" : "Phôi tiêu chuẩn";
       document.getElementById("heroCounter").textContent = `${selectedWed.no} / ${wedTemplates.length}`;
       document.getElementById("wedHeroImg").src = selectedWed.imgSrc;
       document.getElementById("wedHeroImg").alt = `${labelNo} - ${selectedWed.code}`;
@@ -1312,15 +1308,14 @@
       kicker.classList.toggle("scented", selectedWed.isScented);
 
       document.getElementById("wedHeroTitle").textContent = `${labelNo} • ${selectedWed.code}`;
-      document.getElementById("wedHeroPrice").textContent = formatVND(selectedWed.price);
 
-      // Update lightbox too if open
+      // Update lightbox
       document.getElementById("lbImg").src = selectedWed.imgSrc;
-      document.getElementById("lbTitle").textContent = `${labelNo} • ${selectedWed.code} — ${formatVND(selectedWed.price)} / bộ`;
+      document.getElementById("lbTitle").textContent = `${labelNo} • ${selectedWed.code} — ${lineLabel}`;
       document.getElementById("lbSub").textContent = `${selectedWed.isScented ? "✨ Thiệp thơm cao cấp" : "Phôi tiêu chuẩn"} • Mẫu ${selectedWed.no}/${wedTemplates.length}`;
 
       updateFavCounts();
-      calcAll();
+      updateSummary();
     }
 
     function renderGallery() {
@@ -1348,7 +1343,7 @@
             </div>
             <div class="tpl-meta">
               <span class="tpl-code">${t.code}</span>
-              <span class="tpl-price">${(t.price / 1000).toFixed(0)}K</span>
+              <span class="tpl-tag ${t.isScented ? "scented" : ""}">${t.isScented ? "Thiệp thơm" : "Tiêu chuẩn"}</span>
             </div>
           </article>
         `;
@@ -1405,7 +1400,6 @@
       document.body.style.overflow = "";
     }
 
-    // Touch swipe in lightbox
     (function setupLightboxSwipe() {
       let startX = 0;
       const area = document.getElementById("lbSwipeArea");
@@ -1458,7 +1452,6 @@
         const lMonthRaw = parts.find(p => p.type === "month")?.value || "";
         const relYearPart = parts.find(p => p.type === "relatedYear")?.value;
 
-        // Xác định đúng năm Âm lịch (tránh lệch 1 năm với ngày tháng 1-2 Dương lịch trước Tết)
         let lunarYear = relYearPart ? Number(relYearPart) : y;
         const lMonthNum = parseInt(lMonthRaw.replace(/\D/g, ""), 10);
         if (!relYearPart && m <= 2 && lMonthNum >= 11) {
@@ -1472,13 +1465,7 @@
       }
     }
 
-    /* ===== TÍNH BÁO GIÁ ===== */
-    function getWedDiscountRate(qty) {
-      if (qty < 400) return 0;
-      const steps = Math.min(3, Math.floor((qty - 400) / 200) + 1);
-      return steps * 0.025;
-    }
-
+    /* ===== TÓM TẮT LỰA CHỌN (KHÔNG HIỂN THỊ GIÁ) ===== */
     function setWedQty(n) {
       document.getElementById("wedQty").value = n;
       onFormChange();
@@ -1490,88 +1477,48 @@
     }
 
     function onFormChange() {
-      calcAll();
+      updateSummary();
       saveDraft();
     }
 
-    function computeOrderPricing() {
+    function updateSummary() {
       const wedQtyRaw = Math.max(0, Number(document.getElementById("wedQty").value || 0));
-      const minApplied = wedQtyRaw > 0 && wedQtyRaw < 200;
-      const wedQty = wedQtyRaw > 0 ? Math.max(200, wedQtyRaw) : 0;
+      const minWarn = wedQtyRaw > 0 && wedQtyRaw < 200;
       const wedGroup = Math.max(0, Number(document.getElementById("wedGroupQty").value || 0));
-      const discRate = getWedDiscountRate(wedQty);
-      const baseMain = wedQty * selectedWed.price;
-      const discAmount = Math.round(baseMain * discRate);
-      const mainTotal = baseMain - discAmount;
-      const groupTotal = wedGroup * 800;
-      const grand = mainTotal + groupTotal;
-      return { wedQtyRaw, wedQty, minApplied, wedGroup, discRate, baseMain, discAmount, mainTotal, groupTotal, grand };
-    }
 
-    function calcAll() {
-      const p = computeOrderPricing();
-
-      // Highlight active discount tier
-      let activeTier = -1;
-      if (p.wedQty >= 800) activeTier = 3;
-      else if (p.wedQty >= 600) activeTier = 2;
-      else if (p.wedQty >= 400) activeTier = 1;
-      else if (p.wedQty > 0) activeTier = 0;
-
-      document.querySelectorAll("#tierGrid .tier-box").forEach(el => {
-        el.classList.toggle("active", Number(el.dataset.tier) === activeTier);
-      });
-
-      // Highlight quick chips
       document.querySelectorAll("#qtyChips .chip-btn").forEach(btn => {
-        btn.classList.toggle("active", Number(btn.textContent) === p.wedQtyRaw);
+        btn.classList.toggle("active", Number(btn.textContent) === wedQtyRaw);
       });
       document.querySelectorAll("#groupChips .chip-btn").forEach(btn => {
         const v = btn.textContent === "Không" ? 0 : Number(btn.textContent);
-        btn.classList.toggle("active", v === p.wedGroup);
+        btn.classList.toggle("active", v === wedGroup);
       });
 
-      // Upsell hint for next tier
-      let nextTierHint = "";
-      if (p.wedQty > 0 && p.wedQty < 400) {
-        nextTierHint = `<div class="sum-note">💡 Đặt thêm <strong>${400 - p.wedQty} bộ</strong> (đạt 400 bộ) sẽ được giảm ngay <strong>2.5%</strong>.</div>`;
-      } else if (p.wedQty >= 400 && p.wedQty < 600) {
-        nextTierHint = `<div class="sum-note sum-ok">🎉 Đã áp dụng ưu đãi giảm 2.5% (tiết kiệm ${formatVND(p.discAmount)}). Đạt 600 bộ giảm 5.0%!</div>`;
-      } else if (p.wedQty >= 600 && p.wedQty < 800) {
-        nextTierHint = `<div class="sum-note sum-ok">🎉 Đã áp dụng ưu đãi giảm 5.0% (tiết kiệm ${formatVND(p.discAmount)}). Đạt 800 bộ giảm tối đa 7.5%!</div>`;
-      } else if (p.wedQty >= 800) {
-        nextTierHint = `<div class="sum-note sum-ok">🎉 Đã đạt mức ưu đãi cao nhất 7.5% — tiết kiệm ${formatVND(p.discAmount)}!</div>`;
-      }
-
+      const lineName = selectedWed.isScented ? "Thiệp thơm cao cấp" : "Phôi tiêu chuẩn";
       document.getElementById("wedSummary").innerHTML = `
         <div class="sum-row">
-          <span>Mẫu thiệp chọn</span>
-          <strong>Bộ ${pad2(selectedWed.no)} • ${selectedWed.code} (${selectedWed.isScented ? "Thiệp thơm 5K" : "Tiêu chuẩn 4K"})</strong>
+          <span>Mẫu thiệp đang chọn</span>
+          <strong>Bộ ${pad2(selectedWed.no)} • ${selectedWed.code} (${lineName})</strong>
         </div>
         <div class="sum-row">
-          <span>Thiệp chính (${p.wedQty.toLocaleString("vi-VN")} bộ × ${formatVND(selectedWed.price)})</span>
-          <strong>${formatVND(p.baseMain)}</strong>
+          <span>Số lượng thiệp chính dự kiến</span>
+          <strong>${wedQtyRaw > 0 ? wedQtyRaw.toLocaleString("vi-VN") + " bộ" : "Chưa nhập"}</strong>
         </div>
-        ${p.discAmount > 0 ? `
-        <div class="sum-row" style="color:var(--ok);">
-          <span>Ưu đãi số lượng (-${(p.discRate * 100).toFixed(1)}%)</span>
-          <strong>-${formatVND(p.discAmount)}</strong>
-        </div>` : ""}
-        ${p.wedGroup > 0 ? `
+        ${wedGroup > 0 ? `
         <div class="sum-row">
-          <span>Thiệp nhóm họ (${p.wedGroup.toLocaleString("vi-VN")} thiệp × 800đ)</span>
-          <strong>${formatVND(p.groupTotal)}</strong>
+          <span>Thiệp nhóm họ in kèm</span>
+          <strong>${wedGroup.toLocaleString("vi-VN")} thiệp</strong>
         </div>` : ""}
         <div class="sum-row total">
-          <span>Tổng tạm tính</span>
-          <span>${formatVND(p.grand)}</span>
+          <span>Báo giá ưu đãi</span>
+          <span>Liên hệ Zalo 0364 020 184</span>
         </div>
-        ${p.minApplied ? `<div class="sum-note sum-warn">⚠️ Số lượng thiệp chính tối thiểu 200 bộ — hệ thống đã tạm tính theo mức 200 bộ.</div>` : ""}
-        ${nextTierHint}
+        ${minWarn ? `<div class="sum-note sum-warn">⚠️ Lưu ý: Tiệm nhận in thiệp chính từ 200 bộ trở lên (nhắn Zalo để được tư vấn cụ thể).</div>` : ""}
+        <div class="sum-note">💡 Gửi mẫu và số lượng qua Zalo để tiệm báo giá tốt nhất theo số lượng &amp; lên file duyệt miễn phí.</div>
       `;
 
-      document.getElementById("barMeta").textContent = `Bộ ${pad2(selectedWed.no)} • ${selectedWed.code} • #${orderNum}`;
-      document.getElementById("grandTotal").textContent = formatVND(p.grand);
+      document.getElementById("barMeta").textContent = `Đang chọn: Bộ ${pad2(selectedWed.no)} • ${selectedWed.code} (${wedQtyRaw > 0 ? wedQtyRaw + " bộ" : lineName})`;
+      document.getElementById("barSubText").textContent = "Liên hệ Zalo nhận báo giá ưu đãi";
     }
 
     /* ===== LƯU & KHÔI PHỤC NHÁP ===== */
@@ -1600,7 +1547,6 @@
             document.getElementById(id).value = data[id];
           }
         });
-        // Chỉ phục hồi mẫu từ nháp nếu URL không chỉ định ?mau=...
         const urlCode = new URLSearchParams(window.location.search).get("mau");
         if (!urlCode && data.code) {
           const found = wedTemplates.find(x => x.code.toLowerCase() === String(data.code).toLowerCase());
@@ -1620,24 +1566,25 @@
         else el.value = "";
       });
       safeStorageSet(STORAGE_DRAFT_KEY, "");
-      calcAll();
+      updateSummary();
       showToast("Đã làm mới biểu mẫu");
     }
 
-    /* ===== TẠO NỘI DUNG ĐƠN & GỬI ZALO ===== */
+    /* ===== TẠO NỘI DUNG GỬI ZALO ===== */
     function buildOrderMessage() {
-      const p = computeOrderPricing();
       const val = id => (document.getElementById(id).value || "").trim();
+      const wedQty = Math.max(0, Number(val("wedQty") || 0));
+      const wedGroup = Math.max(0, Number(val("wedGroupQty") || 0));
       const solarRaw = val("wedSolarDate");
       const solarFmt = solarRaw ? solarRaw.split("-").reverse().join("/") : "";
+      const lineName = selectedWed.isScented ? "Thiệp thơm cao cấp" : "Phôi tiêu chuẩn";
 
       const lines = [
-        `ĐẶT THIỆP CƯỚI #${orderNum}`,
+        `XIN BÁO GIÁ & ĐẶT THIỆP CƯỚI #${orderNum}`,
         `────────────────────`,
-        `• Mẫu chọn: Bộ ${pad2(selectedWed.no)} - ${selectedWed.code} (${selectedWed.isScented ? "Thiệp thơm 5.000đ" : "Tiêu chuẩn 4.000đ"})`,
-        `• Số lượng thiệp chính: ${p.wedQty} bộ${p.discRate > 0 ? ` (Giảm ${(p.discRate * 100).toFixed(1)}%)` : ""}`,
-        p.wedGroup > 0 ? `• Thiệp nhóm họ: ${p.wedGroup} thiệp (${formatVND(p.groupTotal)})` : null,
-        `• Tổng tạm tính: ${formatVND(p.grand)}`,
+        `• Mẫu chọn: Bộ ${pad2(selectedWed.no)} - ${selectedWed.code} (${lineName})`,
+        wedQty > 0 ? `• Số lượng thiệp chính dự kiến: ${wedQty} bộ` : `• Số lượng thiệp chính: Nhờ tiệm tư vấn`,
+        wedGroup > 0 ? `• Thiệp nhóm họ in kèm: ${wedGroup} thiệp` : null,
         `────────────────────`,
         `• Loại lễ: ${val("wedType")}`,
         val("wedCouple") ? `• Chú rể & Cô dâu: ${val("wedCouple")}` : null,
@@ -1649,7 +1596,8 @@
         val("wedVenue") ? `• Địa điểm: ${val("wedVenue")}` : null,
         val("wedExtraNote") ? `• Ghi chú: ${val("wedExtraNote")}` : null,
         `────────────────────`,
-        `• Liên hệ: ${val("cusName") || "Khách đặt thiệp"}${val("cusPhone") ? " — " + val("cusPhone") : ""}`
+        `• Liên hệ: ${val("cusName") || "Khách đặt thiệp"}${val("cusPhone") ? " — " + val("cusPhone") : ""}`,
+        `Nhờ tiệm báo giá ưu đãi theo số lượng giúp mình mẫu này nhé!`
       ];
 
       return lines.filter(Boolean).join("\n");
@@ -1689,19 +1637,18 @@
     function copyOrderText() {
       const msg = buildOrderMessage();
       copyTextToClipboard(msg).then(() => {
-        showToast("Đã sao chép nội dung đơn đặt thiệp!");
+        showToast("Đã sao chép nội dung gửi Zalo!");
       });
     }
 
     function confirmSendZalo() {
       const msg = buildOrderMessage();
       copyTextToClipboard(msg).then(() => {
-        showToast("Đã sao chép đơn & đang mở Zalo...");
+        showToast("Đã sao chép & đang mở Zalo...");
       });
       window.open(`https://zalo.me/${ZALO_PHONE}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
     }
 
-    /* ===== ẨN NÚT FLOAT KHI ĐÃ CUỘN TỚI FORM ===== */
     function handleScroll() {
       const formTop = document.getElementById("orderFormSection").getBoundingClientRect().top;
       const btn = document.getElementById("floatJumpBtn");
@@ -1709,7 +1656,6 @@
     }
     window.addEventListener("scroll", handleScroll, { passive: true });
 
-    /* ===== KHỞI TẠO ===== */
     (function init() {
       const params = new URLSearchParams(window.location.search);
       const mau = params.get("mau");
